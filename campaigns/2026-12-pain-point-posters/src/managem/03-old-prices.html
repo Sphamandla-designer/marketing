@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/managem.css">
+<script src="../lib/rough.js"></script><script src="../lib/hand.js"></script>
+<style>
+.h{position:absolute;left:60px;right:60px;top:150px}
+.h .m-h{font-size:84px}
+.paper{position:absolute;left:70px;top:520px;width:690px;background:#fbfaf6;color:#1b2333;padding:38px 42px 30px;transform:rotate(-2.2deg);
+  box-shadow:0 2px 0 #e9e6dd,0 40px 70px -26px rgba(0,0,0,.8);font-family:'Inter'}
+.paper .top{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #1b2333;padding-bottom:14px}
+.paper .top b{font:700 30px Inter;letter-spacing:.06em}
+.paper .top small{font:14px/1.5 'IBM Plex Mono';color:#667;text-align:right;display:block}
+.paper .meta{font:15px/1.6 'IBM Plex Mono';color:#556;margin:16px 0 8px}
+.ln{display:grid;grid-template-columns:1fr 90px 110px 120px;gap:8px;padding:30px 0 12px;border-bottom:1px solid #e4e1d8;font-size:19px}
+.ln.h2{padding:12px 0}
+.ln.h2{font:600 12px Inter;letter-spacing:.12em;color:#889;text-transform:uppercase}
+.ln span:not(:first-child){text-align:right}
+.tot{display:flex;justify-content:space-between;font:700 22px Inter;padding-top:16px}
+.pen{position:absolute;color:#c8102e;font-family:'Caveat';font-weight:700}
+.side{position:absolute;left:800px;top:640px;width:260px;font-size:44px;transform:rotate(3deg);line-height:1}
+.fix{position:absolute;left:60px;right:60px;top:1092px;font-weight:300;font-size:28px;line-height:1.4;color:var(--on)}
+.fix b{font-weight:600;color:var(--t300)}
+</style></head><body>
+<div class="poster grain dark"><div class="glow"></div>
+  <div class="m-top"><img src="../assets/managem-logo-rev.png"><span class="m-tag">FOR WATERPROOFING & ROOFING CONTRACTORS</span></div>
+  <div class="h"><div class="m-h">You quoted on last year’s<br>prices. <em>Your margin paid<br>the difference.</em></div></div>
+  <div class="paper">
+    <div class="top"><b>QUOTATION</b><small>Q-2025-118<br>Valid 30 days</small></div>
+    <div class="meta">Torch-on waterproofing · flat roof · 420 m²</div>
+    <div class="ln h2"><span>Item</span><span>Qty</span><span>Rate</span><span>Amount</span></div>
+    <div class="ln"><span>Torch-on membrane 4mm</span><span>420 m²</span><span id="r1">R 185</span><span>R 77 700</span></div>
+    <div class="ln"><span>Primer &amp; prep</span><span>420 m²</span><span id="r2">R 38</span><span>R 15 960</span></div>
+    <div class="ln"><span>Labour</span><span>6 days</span><span>R 9 400</span><span>R 56 400</span></div>
+    <div class="tot"><span>Total excl. VAT</span><span id="tt">R 150 060</span></div>
+  </div>
+  <div class="pen" id="p1" style="font-size:42px;transform:rotate(-8deg)">R 214!</div>
+  <div class="pen" id="p2" style="font-size:42px;transform:rotate(-6deg)">R 46</div>
+  <div class="side hand mk">price list from<br>18 months ago…<br>costs moved.</div>
+  <div class="fix">ManaGEM quotes from <b>your own product list, on today’s costs</b> — VAT added, out as a PDF before you leave site.</div>
+  <div class="m-foot"><span class="m-btn">Start your free trial</span><span class="m-chk"><b>✓</b> 14 days free &nbsp; <b>✓</b> No card needed</span><span class="m-url">managem.co.za</span></div>
+</div>
+<script>ready(H=>{
+  const r='#c8102e';
+  const b1=H.box('#r1'),b2=H.box('#r2');
+  Object.assign(p1.style,{left:(b1.x-10)+'px',top:(b1.y-44)+'px'});Object.assign(p2.style,{left:(b2.x+4)+'px',top:(b2.y-44)+'px'});
+  H.strike('#r1',{color:r,width:3.5}); H.strike('#r2',{color:r,width:3.5});
+  H.circle('#tt',{color:r,padX:16,padY:10,width:3.5});
+  H.underline('.h em',{color:'#FFD23F',width:5,dy:2});
+});</script>
+</body></html>

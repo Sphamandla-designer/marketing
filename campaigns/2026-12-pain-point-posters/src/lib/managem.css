@@ -1,0 +1,26 @@
+/* ManaGEM — job management for SA contractors. Tokens from the live product site:
+   navy-950 #070B15 / 900 #0B1222 / 800 #0F172A, gem teal #00BFA6, teal-300 #5EEAD4, sky #0EA5E9,
+   Outfit display, IBM Plex Mono labels, 16–24px radii, white pill CTA.
+   Hand element: site-marker yellow — the paint contractors actually mark jobs with. */
+:root{--n950:#070B15;--n900:#0B1222;--n800:#0F172A;--n700:#162036;--gem:#00BFA6;--t300:#5EEAD4;--sky:#0EA5E9;
+  --on:#F1F5F9;--onm:#A7B3C6;--line:rgba(255,255,255,.10);--mk:#FFD23F}
+.poster{background:var(--n900);color:var(--on);font-family:'Outfit',sans-serif}
+.glow{position:absolute;inset:0;background:
+  radial-gradient(900px 520px at 85% -5%,rgba(0,191,166,.22),transparent 60%),
+  radial-gradient(700px 600px at -10% 110%,rgba(14,165,233,.16),transparent 60%),
+  repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 22px),var(--n900)}
+.m-top{position:absolute;left:60px;right:60px;top:52px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.m-top img{height:40px}
+.m-tag{font-family:'IBM Plex Mono';font-size:15px;letter-spacing:.08em;color:var(--onm);border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+.m-tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gem);margin-right:10px;vertical-align:1px}
+.m-h{font-family:'Outfit';font-weight:600;letter-spacing:-.025em;line-height:1.0}
+.m-h em{font-style:normal;color:var(--t300)}
+.m-sub{font-family:'Outfit';font-weight:300;font-size:27px;line-height:1.42;color:var(--onm)}
+.m-card{background:#fff;border-radius:22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.06);overflow:hidden}
+.m-card img{display:block;width:100%}
+.m-foot{position:absolute;left:60px;right:60px;bottom:56px;display:flex;align-items:center;gap:26px;z-index:5}
+.m-btn{background:#fff;color:var(--n900);font-weight:600;font-size:25px;border-radius:999px;padding:20px 34px}
+.m-chk{font-size:19px;color:var(--onm);line-height:1.6}
+.m-chk b{color:var(--t300);font-weight:500}
+.m-url{margin-left:auto;font-family:'IBM Plex Mono';font-size:19px;color:var(--on)}
+.mk{color:var(--mk)}

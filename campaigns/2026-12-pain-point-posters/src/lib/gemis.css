@@ -1,0 +1,28 @@
+/* GEMIS (gemis.co.za) — custom business software.
+   Tokens lifted from the live site: navy #16395e, navy-deep #0b2642, ink #121a26,
+   blue #2a5c8a, steel #96bbd5, paper #f3f4f6. Montserrat display (light, caps), Inter text,
+   square corners, hairline rules, wireframe isometric cubes. */
+:root{--navy:#16395e;--deep:#0b2642;--ink:#121a26;--ink2:#4b5563;--blue:#2a5c8a;--steel:#96bbd5;
+  --paper:#f3f4f6;--wash:#e6edf4;--rule:#d9dee5;--pen:#d1202f}
+.poster{background:#fff;color:var(--ink);font-family:'Inter',sans-serif}
+.g-bar{position:absolute;left:0;right:0;top:0;height:86px;background:var(--deep);display:flex;align-items:center;
+  justify-content:space-between;padding:0 60px;color:#fff;z-index:5}
+.g-logo{display:flex;align-items:center;gap:14px;font-family:'Montserrat';font-weight:500;font-size:19px;letter-spacing:.2em}
+.g-logo img{width:38px}
+.g-tag{font-family:'Montserrat';font-weight:400;font-size:15px;letter-spacing:.22em;color:var(--steel)}
+.blueprint{background-color:var(--deep);
+  background-image:repeating-linear-gradient(90deg,rgba(150,187,213,.07) 0 1px,transparent 1px 7px),
+  linear-gradient(160deg,#0e2d4d 0%,#0b2642 55%,#081d34 100%)}
+.g-eyebrow{font-family:'Montserrat';font-weight:500;font-size:17px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue)}
+.g-h{font-family:'Montserrat';font-weight:300;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.g-h b{font-weight:600}
+.g-body{font-family:'Inter';font-size:27px;line-height:1.45;color:var(--ink2)}
+.g-btn{display:inline-block;background:#fff;color:var(--deep);font-family:'Montserrat';font-weight:500;font-size:18px;
+  letter-spacing:.14em;padding:24px 28px;text-transform:uppercase}
+.g-btn.dark{background:var(--deep);color:#fff}
+.g-foot{position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;color:#fff;z-index:5}
+.g-url{font-family:'Montserrat';font-weight:400;font-size:20px;letter-spacing:.16em}
+.g-stat{display:flex;flex-direction:column;border-left:1px solid rgba(255,255,255,.35);padding-left:20px}
+.g-stat b{font-family:'Montserrat';font-weight:300;font-size:56px;line-height:1}
+.g-stat span{font-family:'Montserrat';font-size:14px;letter-spacing:.18em;text-transform:uppercase;margin-top:8px;color:var(--steel)}
+.mono{font-family:'IBM Plex Mono',monospace}

@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/tech.css"><script src="../lib/rough.js"></script><script src="../lib/hand.js"></script>
+<style>
+.photo{background-image:url(../assets/photo-conference.jpg);background-position:center 70%;filter:saturate(.85)}
+.panel{top:250px;width:800px}
+.panel .t-h{font-size:64px;margin-top:20px}
+.panel .t-h q{quotes:"“" "”"}
+.quote{top:790px}
+.qmark{position:absolute;font-family:Caveat;font-weight:700;color:#e58c9a;font-size:70px}
+.stats{position:absolute;left:60px;right:60px;top:1062px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #cfc5b3;padding-top:22px}
+.stats b{display:block;font:500 34px Fraunces;color:var(--navy)}
+.stats span{font-size:17px;color:var(--muted)}
+#wk,#min,#ais,#bq,#blank{white-space:nowrap}
+</style></head><body><div class="poster grain">
+<div class="t-bar"><div class="t-logo"><img src="../assets/gemis-heritage-diamond.svg"><div class="w"><b>GEMIS</b><small>TECHNICAL ACADEMY</small></div></div><div class="t-eb">For board members &amp; directors</div></div>
+<div class="photo"></div>
+<div class="panel"><div class="t-eb">Expertise to Advisory track</div>
+  <div class="t-h">Management says<br><span id="ais">“AI strategy.”</span><br><i>Do you know what to ask?</i></div>
+  <div class="t-sub">Two days to understand what AI can and can’t do, where the real risks sit — and how to engage management with confidence.</div></div>
+<div class="qmark" id="qm1" style="transform:rotate(-12deg)">?</div><div class="qmark" id="qm2" style="transform:rotate(10deg);font-size:54px">?</div>
+<div class="quote"><div class="av" style="background-image:url(../assets/tech-kevin.jpg)"></div>
+  <div><q>I’ll be honest, I arrived sceptical … As a board member, that matters. <span id="bq">I can ask better questions</span>, engage properly with management on AI.</q>
+  <div class="who"><b>Kevin Patel</b> · Non-executive board member · Former CEO, Premier Fishing SA</div></div></div>
+<div class="stats"><div><b>2 days</b><span>hands-on, on your own work</span></div><div><b>1 track</b><span>chosen by you</span></div><div><b>30 days</b><span>continued support</span></div></div>
+<div class="t-foot"><div class="t-date"><small>GEMIS AI ADVANTAGE · NEXT RETREAT</small><b>13–14 January 2027</b><span>Jordan Wine Estate, Stellenbosch · R9,999 excl. VAT</span></div><span class="t-btn">Reserve your seat</span><span class="t-url">GEMIS.TECH</span></div>
+</div><script>ready(H=>{
+  const b=H.box('#ais');
+  Object.assign(qm1.style,{left:(b.x+b.w+34)+'px',top:(b.y-26)+'px'});
+  Object.assign(qm2.style,{left:(b.x+b.w+76)+'px',top:(b.y+4)+'px'});
+  H.circle('#ais',{color:'#e58c9a',width:3.5,padX:22,padY:6,dx:6});
+  H.underline('#bq',{color:'#7b2233',width:3.5,dy:0});
+});</script></body></html>

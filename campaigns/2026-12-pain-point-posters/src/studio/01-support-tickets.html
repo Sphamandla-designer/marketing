@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/studio.css"><script src="../lib/rough.js"></script><script src="../lib/hand.js"></script><script src="../lib/shards.js"></script>
+<style>
+.h{position:absolute;left:60px;right:60px;top:160px}
+.h .s-h{font-size:96px}
+.h .s-sub{margin-top:26px;max-width:800px}
+.win{left:60px;top:520px;width:700px}
+.t{display:grid;grid-template-columns:86px 1fr 74px;padding:15px 20px;border-bottom:1px solid #eef0f3;font:400 19px 'JetBrains Mono';align-items:center}
+.t:last-child{border:0}
+.t em{font-style:normal;color:var(--grey);font-size:15px}
+.t s{text-decoration:none;font-size:13px;color:#c2410c;text-align:right}
+.note{position:absolute;left:790px;top:600px;width:260px;font-size:46px;transform:rotate(4deg);color:var(--pink)}
+.fix{position:absolute;left:60px;right:60px;top:1000px;font-size:25px;line-height:1.45;color:#3c3c44;font-weight:500}
+.fix b{color:var(--ink);font-weight:800}
+</style></head><body><div class="poster grain">
+<div class="s-top"><div class="s-logo"><img src="../assets/studio-mark.svg"><div><b>GEMIS</b><small>STUDIO</small></div></div><div class="s-tag">For product owners &amp; heads of digital</div></div>
+<div class="h"><div class="s-h">Your support inbox<br>is full of <em>“How do I…?”</em></div>
+<div class="s-sub">That isn’t a training problem. It’s a design problem — and every ticket is a cost.</div></div>
+<div class="win"><div class="bar"><i></i><i></i><i></i><span>Support · Open (148)</span></div>
+<div class="t"><em>#4812</em><span id="t1">How do I add a second site?</span><s>NEW</s></div>
+<div class="t"><em>#4811</em><span id="t2">How do I find last month’s invoices?</span><s>NEW</s></div>
+<div class="t"><em>#4809</em><span>Where is the export button??</span><s>NEW</s></div>
+<div class="t"><em>#4807</em><span id="t4">How do I undo a submitted form?</span><s>NEW</s></div>
+<div class="t"><em>#4806</em><span id="t5">How do I add a second site?</span><s>NEW</s></div>
+<div class="t"><em>#4803</em><span>Filters reset every time I go back</span><s>NEW</s></div>
+</div>
+<div class="note hand">same 3 screens.<br>every week.</div>
+<div class="fix"><b>Product Teardown.</b> A senior designer sits with your product for five days and returns what is actually wrong, ranked by impact — plus five screens redesigned.</div>
+<div class="s-foot"><span class="s-btn">Book a teardown →</span><div class="s-offer"><b>5 days · R6,500 excl. VAT</b><br>Fee credited in full within 60 days</div><span class="s-url">GEMIS.CO.ZA/STUDIO</span></div>
+</div><script>ready(H=>{
+  shards([['900,0 1080,0 1080,230','gp',.9],['1000,260 1080,200 1080,420','go',.85]]);
+  const p='#ff1f7a';
+  ['#t1','#t2','#t4','#t5'].forEach((s,i)=>H.highlight(s,{color:'#ff9cc6',opacity:.34,seed:20+i,pad:2}));
+  H.path([[772,580],[790,600],[792,820],[772,840]],{color:p,width:4.5});
+  H.tally(800,740,11,{color:p,width:3.5,h:44});
+  H.underline('.h em',{color:p,width:5,dy:4});
+});</script></body></html>

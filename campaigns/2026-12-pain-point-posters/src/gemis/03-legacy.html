@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/gemis.css">
+<script src="../lib/rough.js"></script><script src="../lib/hand.js"></script><script src="iso.js"></script>
+<style>
+.poster{color:#fff}
+.bg{position:absolute;inset:0}
+.head{position:absolute;left:60px;right:60px;top:150px}
+.head .g-eyebrow{color:var(--steel)}
+.head .g-h{font-size:70px;margin-top:26px;line-height:1.12}
+.head .g-h b{display:block;margin-top:10px}
+.app{position:absolute;left:60px;top:590px;width:640px;height:400px;background:#c9ced6;border:2px solid #e9ecef;box-shadow:0 40px 70px -30px rgba(0,0,0,.7);transform:rotate(-1.5deg);color:#1c2430}
+.app .tb{height:34px;background:linear-gradient(90deg,#2c4a7a,#6b8bbd);color:#fff;font:600 16px/34px 'IBM Plex Mono';padding:0 12px}
+.app .menu{font:15px/30px 'IBM Plex Mono';padding:0 12px;border-bottom:1px solid #9aa3ae}
+.app .body{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:16px;font:16px 'IBM Plex Mono'}
+.app .fld{height:26px;background:#fff;border:1px inset #888;margin-bottom:10px}
+.app .lbl{height:26px;margin-bottom:10px;line-height:26px}
+.app .st{position:absolute;left:0;right:0;bottom:0;height:28px;background:#b4bac3;font:14px/28px 'IBM Plex Mono';padding:0 12px;color:#333}
+.app .btn{display:inline-block;border:2px outset #ddd;background:#d8dce1;padding:4px 16px;margin-top:6px;margin-right:8px}
+.sticky.s1{left:540px;top:730px;width:300px;transform:rotate(4deg);font-size:40px}
+.copy{position:absolute;left:60px;top:1060px;width:600px;font-family:Inter;font-size:24px;line-height:1.45;color:#c8d8e8}
+.copy b{color:#fff;font-weight:600}
+.cubes{position:absolute;right:-30px;top:900px;width:440px;height:340px;opacity:.9}
+</style></head><body>
+<div class="poster grain dark">
+  <div class="bg blueprint"></div>
+  <div class="g-bar" style="border-bottom:1px solid rgba(150,187,213,.2)"><div class="g-logo"><img src="../assets/gemis-diamond-white.svg">GEM INFORMATION SYSTEMS</div><div class="g-tag">FOR BUSINESS OWNERS</div></div>
+  <div class="head">
+    <div class="g-eyebrow">The system nobody will touch</div>
+    <div class="g-h">The developer left<br>in <span id="yr">2019</span>.<b>The system still runs<br>your business.</b></div>
+  </div>
+  <div class="app">
+    <div class="tb">JobTrack Pro v2.3.1</div>
+    <div class="menu">File &nbsp; Edit &nbsp; Jobs &nbsp; Reports &nbsp; Tools &nbsp; Help</div>
+    <div class="body">
+      <div><div class="lbl">Customer</div><div class="lbl">Site</div><div class="lbl">Job type</div><div class="lbl">Amount</div></div>
+      <div><div class="fld"></div><div class="fld"></div><div class="fld" style="width:60%"></div><div class="fld" style="width:40%"></div>
+        <span class="btn">Save</span><span class="btn">Export</span></div>
+    </div>
+    <div class="st" id="lu">Last updated 14/03/2019 · Licence expired</div>
+  </div>
+  <div class="sticky s1 marker">DO NOT TOUCH!!<br><span style="font-size:30px">only Johan knows how it works</span></div>
+  <div class="cubes" id="cubes"></div>
+  <div class="copy">We modernise ageing systems <b>in stages</b> — no big-bang rewrite, no lost history. Then we stay: <b>some clients have been with us for over a decade.</b></div>
+  <div class="g-foot" style="border-top:1px solid rgba(150,187,213,.2)">
+    <span class="g-btn">Book a discovery session</span>
+    <span class="g-url">GEMIS.CO.ZA</span>
+    <div class="g-stat"><b>10+</b><span>years with our longest clients</span></div>
+  </div>
+</div>
+<script>ready(H=>{
+  isoCubes(document.getElementById('cubes'),[[0,0,0,300,200],[1,0,0,300,200],[0,1,0,300,200],[1,1,0,300,200],[0,0,1,300,200],[2,1,0,300,200,.5],[1,2,0,300,200,.5]],58,'rgba(220,232,242,.45)');
+  H.circle('#yr',{color:'#ff5a63',padX:16,padY:2,width:4.5,dy:4});
+  H.underline('#lu',{color:'#d1202f',width:4,dy:-2});
+});</script>
+</body></html>

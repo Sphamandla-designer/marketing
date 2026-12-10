@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/managem.css">
+<script src="../lib/rough.js"></script><script src="../lib/hand.js"></script>
+<style>
+.h{position:absolute;left:60px;right:60px;top:150px}
+.h .m-h{font-size:100px}
+.h .m-sub{margin-top:26px;max-width:860px}
+.tbl{position:absolute;left:60px;top:545px;width:830px;transform:rotate(-1deg)}
+.tbl .url{background:#eef2f7;padding:12px 18px;font:15px 'IBM Plex Mono';color:#5b6b82;border-bottom:1px solid #e2e8f0}
+.wrap{position:relative}
+.anc{position:absolute}
+.note{position:absolute;left:760px;top:445px;width:300px;font-size:46px;transform:rotate(-6deg);text-align:right}
+.chips{position:absolute;left:60px;right:60px;top:1150px;display:flex;gap:12px;flex-wrap:wrap}
+.chips span{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:10px 18px;font-size:19px;color:var(--on)}
+.chips span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gem);margin-right:10px;vertical-align:2px}
+</style></head><body>
+<div class="poster grain dark"><div class="glow"></div>
+  <div class="m-top"><img src="../assets/managem-logo-rev.png"><span class="m-tag">FOR OWNERS WHO DO THEIR OWN DEBTORS</span></div>
+  <div class="h">
+    <div class="m-h">Finished the job.<br><em>Forgot the invoice.</em></div>
+    <div class="m-sub">How much finished work is unbilled or overdue right now? If it takes more than ten seconds to answer, it is costing you.</div>
+  </div>
+  <div class="tbl m-card"><div class="url">app.managem.co.za/debtors</div>
+    <div class="wrap"><img src="../assets/mg-debtors-crop.png">
+      <span class="anc" id="d90" style="left:70.5%;top:90.5%;width:10.5%;height:6.5%"></span>
+      <span class="anc" id="d61" style="left:70.5%;top:79%;width:10.5%;height:6.5%"></span>
+      <span class="anc" id="bal" style="left:84%;top:90.5%;width:14%;height:6.5%"></span>
+    </div></div>
+  <div class="note hand mk">chase this<br>one first ↓</div>
+  <div class="chips"><span>Invoice straight from the job</span><span>Debtors aged by customer</span><span>Posts to Sage or Xero</span></div>
+  <div class="m-foot"><span class="m-btn">Start your free trial</span><span class="m-chk"><b>✓</b> 14 days free &nbsp; <b>✓</b> No card needed</span><span class="m-url">managem.co.za</span></div>
+</div>
+<script>ready(H=>{
+  const y='#FFD23F';
+  H.circle('#d90',{color:'#e11d48',padX:10,padY:8,width:4.5});
+  H.circle('#bal',{color:'#e11d48',padX:10,padY:8,width:4.5,seed:5});
+  H.highlight('#d61',{color:'#ffd23f',opacity:.45});
+  H.underline('.h em',{color:y,width:5,dy:4});
+});</script>
+</body></html>

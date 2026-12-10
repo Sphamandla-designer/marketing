@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/studio.css"><script src="../lib/rough.js"></script><script src="../lib/hand.js"></script><script src="../lib/shards.js"></script>
+<style>
+.h{position:absolute;left:60px;right:60px;top:160px}
+.h .s-h{font-size:84px}
+.win{left:60px;top:560px;width:760px;height:400px}
+.app{display:grid;grid-template-columns:170px 1fr;height:100%}
+.side{background:#f1f2f5;padding:18px;border-right:1px solid var(--rule)}
+.side div{height:16px;border-radius:4px;background:#dfe1e6;margin-bottom:14px}
+.side div:first-child{background:#c9ccd3;width:70%}
+.main{padding:22px 24px}
+.main .ttl{font:800 24px Manrope;margin-bottom:16px}
+.fld{display:grid;grid-template-columns:150px 1fr;gap:12px;margin-bottom:12px;font:500 15px 'JetBrains Mono';color:var(--grey);align-items:center}
+.fld i{height:34px;border:1px solid var(--rule);border-radius:8px;display:block}
+.btns{margin-top:12px;display:flex;gap:10px}
+.btns span{border:1px solid var(--rule);border-radius:8px;padding:9px 14px;font:600 14px Manrope;color:#777}
+.sticky.s1{left:680px;top:830px;width:330px;transform:rotate(5deg);font-size:40px;line-height:1.05}
+.callout{position:absolute;left:700px;top:600px;width:340px;font-size:40px;transform:rotate(-3deg);color:var(--pink)}
+.fix{position:absolute;left:60px;right:60px;top:1040px;font-size:25px;line-height:1.45;color:#3c3c44;font-weight:500}
+.fix b{color:var(--ink);font-weight:800}
+</style></head><body><div class="poster grain">
+<div class="s-top"><div class="s-logo"><img src="../assets/studio-mark.svg"><div><b>GEMIS</b><small>STUDIO</small></div></div><div class="s-tag">For teams stuck with internal systems</div></div>
+<div class="h"><div class="s-h">Your team built<br>a spreadsheet to avoid<br><em>the system you paid for.</em></div></div>
+<div class="win"><div class="bar"><i></i><i></i><i></i><span>ops.internal / jobs / new</span></div>
+<div class="app"><div class="side"><div></div><div></div><div></div><div></div><div></div><div></div></div>
+<div class="main"><div class="ttl">New job record</div>
+<div class="fld">Client ID*<i></i></div><div class="fld">Site code*<i></i></div><div class="fld">Category (1–47)*<i id="cat"></i></div><div class="fld">Sub-category*<i></i></div>
+<div class="btns"><span>Validate</span><span>Save draft</span><span>Submit for approval</span></div></div></div></div>
+<div class="sticky s1 hand">just use the Excel.<br>trust me.</div>
+<div class="callout hand">47 options?!</div>
+<div class="fix"><b>Interface Refresh Sprint.</b> The screens that matter most — up to 12 — redesigned in two weeks to a developer-ready standard your team will actually use. WCAG 2.2 AA included.</div>
+<div class="s-foot"><span class="s-btn">Book a teardown →</span><div class="s-offer"><b>Start with a 5-day Teardown</b><br>Scope and price fixed in writing</div><span class="s-url">GEMIS.CO.ZA/STUDIO</span></div>
+</div><script>ready(H=>{
+  shards([['1080,1070 1080,1235 985,1235','go',.85],['880,0 1080,0 1080,220','gp',.9],['950,250 1080,200 1040,330','#ff7a12',.6,1]]);
+  const p='#ff1f7a';
+  H.circle('#cat',{color:p,padX:12,padY:10,width:4});
+  const b=H.box('#cat'); H.arrow([780,660],[b.x+b.w+18,b.y+4],{color:p,bend:-24,width:4});
+  H.underline('.h em',{color:p,width:5,dy:4});
+});</script></body></html>

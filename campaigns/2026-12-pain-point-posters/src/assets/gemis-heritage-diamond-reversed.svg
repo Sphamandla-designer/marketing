@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 6 34 28" role="img" aria-labelledby="title desc">
+  <title id="title">GEMIS heritage diamond reversed</title>
+  <desc id="desc">The original faceted GEMIS diamond in warm white and wine red for dark backgrounds.</desc>
+  <g fill="#f3eee5">
+    <polygon points="6.70,7.19 12.84,7.19 10.73,14.56 3.54,14.56"/>
+    <polygon points="14.27,7.19 25.73,7.19 27.84,14.56 12.16,14.56"/>
+    <polygon points="27.16,7.19 33.30,7.19 36.46,14.56 29.27,14.56"/>
+    <polygon points="4.08,15.94 10.81,15.94 17.54,30.36"/>
+    <polygon points="29.19,15.94 35.92,15.94 22.46,30.36"/>
+  </g>
+  <polygon fill="#c25566" points="12.33,15.94 27.67,15.94 20.00,32.37"/>
+</svg>

@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/studio.css"><script src="../lib/rough.js"></script><script src="../lib/hand.js"></script><script src="../lib/shards.js"></script>
+<style>
+.h{position:absolute;left:60px;right:60px;top:160px}
+.h .s-h{font-size:92px}
+.h .s-sub{margin-top:24px;max-width:860px}
+.canvas{position:absolute;left:0;right:0;top:590px;height:440px;background:#e9eaee;
+  background-image:radial-gradient(#c9cbd2 1.2px,transparent 1.2px);background-size:22px 22px}
+.fr{position:absolute;background:#fff;border-radius:6px;box-shadow:0 10px 24px -16px rgba(0,0,0,.4)}
+.fr .lb{position:absolute;top:-24px;left:0;font:500 13px 'JetBrains Mono';color:#6b6b74;white-space:nowrap}
+.fr .blk{position:absolute;border-radius:4px;background:#eceef2}
+.note{position:absolute;left:600px;top:935px;width:400px;font-size:44px;transform:rotate(-4deg);color:var(--pink);text-align:right}
+.fix{position:absolute;left:60px;right:60px;top:1040px;font-size:25px;line-height:1.45;color:#3c3c44;font-weight:500}
+.fix b{color:var(--ink);font-weight:800}
+</style></head><body><div class="poster grain">
+<div class="s-top"><div class="s-logo"><img src="../assets/studio-mark.svg"><div><b>GEMIS</b><small>STUDIO</small></div></div><div class="s-tag">For founders &amp; product leads</div></div>
+<div class="h"><div class="s-h">The redesign<br>looked great.<br><em>Nine months ago.</em></div>
+<div class="s-sub" style="margin-top:42px">A beautiful file that never ships is the most<br>expensive design you will ever pay for.</div></div>
+<div class="canvas">
+  <div class="fr" style="left:60px;top:70px;width:260px;height:320px"><span class="lb">Home_v14_FINAL</span><div class="blk" style="left:16px;top:16px;right:16px;height:110px;background:#ffd6e6"></div><div class="blk" style="left:16px;top:140px;width:160px;height:14px"></div><div class="blk" style="left:16px;top:164px;width:200px;height:14px"></div></div>
+  <div class="fr" style="left:350px;top:70px;width:260px;height:320px"><span class="lb" id="lb2">Home_v14_FINAL_final</span><div class="blk" style="left:16px;top:16px;right:16px;height:110px;background:#ffe2cc"></div><div class="blk" style="left:16px;top:140px;width:160px;height:14px"></div><div class="blk" style="left:16px;top:164px;width:200px;height:14px"></div></div>
+  <div class="fr" style="left:640px;top:70px;width:200px;height:240px"><span class="lb">Checkout — approved?</span><div class="blk" style="left:14px;top:14px;right:14px;height:60px"></div><div class="blk" style="left:14px;top:86px;right:14px;height:60px"></div></div>
+  <div class="fr" style="left:870px;top:70px;width:170px;height:240px"><span class="lb">Dev handoff ???</span></div>
+</div>
+<div class="note hand">still not live.</div>
+<div class="fix"><b>Designed to be built.</b> We design the screen and build what we design, under one roof. Developer handoff is in every price — plus thirty days of aftercare.</div>
+<div class="s-foot"><span class="s-btn">Book a teardown →</span><div class="s-offer"><b>Diagnose · Refresh · Build</b><br>Fee credited when you climb</div><span class="s-url">GEMIS.CO.ZA/STUDIO</span></div>
+</div><script>ready(H=>{
+  shards([['860,0 1080,0 1080,300','gp',.9],['780,60 920,20 880,170','go',.8],['700,10 790,0 760,90','#ff1f7a',.5,1]]);
+  const p='#ff1f7a';
+  H.cross('.fr:nth-child(4)',{color:p,width:4,pad:-20});
+  H.underline('.h em',{color:p,width:5,dy:4});
+  H.underline('#lb2',{color:p,width:3,dy:2});
+});</script></body></html>

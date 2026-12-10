@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/gemis.css">
+<script src="../lib/rough.js"></script><script src="../lib/hand.js"></script>
+<style>
+.top{position:absolute;left:0;right:0;top:86px;height:520px;padding:54px 60px 0}
+.sub{font-family:Inter;font-size:25px;line-height:1.45;color:#b9cde0;margin-top:34px;max-width:860px}
+.top .g-h{font-size:80px;color:#fff;margin-top:26px}
+.top .g-eyebrow{color:var(--steel)}
+.paper{position:absolute;left:0;right:0;top:606px;bottom:150px;background:var(--paper)}
+.card{position:absolute;width:560px;background:#fff;border:1px solid var(--rule);box-shadow:0 18px 40px -22px rgba(11,38,66,.45)}
+.card .hd{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--rule);
+  font-family:'Montserrat';font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)}
+.card .hd i{font-style:normal;font-family:'IBM Plex Mono';letter-spacing:0;text-transform:none;font-size:15px;color:#8a93a1}
+.card .row{display:grid;grid-template-columns:110px 1fr 150px;gap:10px;padding:16px 20px;font-family:'IBM Plex Mono';font-size:19px;color:var(--ink)}
+.card .row.dim{color:#a0a8b4}
+.c1{left:60px;top:654px;transform:rotate(-1.2deg)}
+.c2{left:300px;top:810px;transform:rotate(.8deg)}
+.wa{position:absolute;left:150px;top:968px;width:520px;background:#dcf8c6;border-radius:4px 18px 18px 18px;padding:18px 22px 14px;
+  font-family:'Inter';font-size:22px;line-height:1.35;color:#1f2a1c;box-shadow:0 14px 30px -18px rgba(0,0,0,.45);transform:rotate(-.6deg)}
+.wa small{display:block;font-size:14px;color:#6b7b66;text-align:right;margin-top:4px}
+.wa b{font-weight:600}
+.note{position:absolute;right:70px;top:676px;width:320px;color:var(--pen);font-size:46px;transform:rotate(-4deg);text-align:left}
+.fix{position:absolute;left:740px;top:1018px;width:290px;font-family:'Inter';font-size:21px;line-height:1.45;color:var(--ink)}
+.fix b{display:block;font-family:'Montserrat';font-weight:600;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+</style></head><body>
+<div class="poster grain">
+  <div class="g-bar"><div class="g-logo"><img src="../assets/gemis-diamond-white.svg">GEM INFORMATION SYSTEMS</div><div class="g-tag">FOR OPERATIONS DIRECTORS</div></div>
+  <div class="top blueprint">
+    <div class="g-eyebrow">Double capture · the quiet cost</div>
+    <div class="g-h">Your team captures<br>every job <b>three <span id="three">times.</span></b></div>
+    <div class="sub">Once in the spreadsheet. Again in accounting. Once more in the WhatsApp group. Every week, someone is paid to retype work that is already done.</div>
+  </div>
+  <div class="paper"></div>
+
+  <div class="card c1"><div class="hd">Spreadsheet<i>JOBS_2026.xlsx</i></div>
+    <div class="row dim"><span>1141</span><span>Parow · roof</span><span>R31 200</span></div>
+    <div class="row"><span>1142</span><span>Bellville · seal</span><span id="a1">R48 500</span></div></div>
+  <div class="card c2"><div class="hd">Accounting<i>Invoice INV-0877</i></div>
+    <div class="row"><span>1142</span><span>Bellville · seal</span><span id="a2">R48 500</span></div>
+    <div class="row dim"><span>1143</span><span>Durbanville</span><span>R12 900</span></div></div>
+  <div class="wa">Bellville job done ✔ pls invoice&nbsp; <b id="a3">R48 500</b> &nbsp;and update the sheet 🙏<small>16:52</small></div>
+
+  <div class="note hand">same job.<br>same amount.<br>three people.</div>
+  <div class="fix"><b>The fix</b>We connect the systems you already run, so a job is captured once and trusted everywhere.</div>
+
+  <div class="g-foot blueprint">
+    <span class="g-btn">Book a discovery session</span>
+    <span class="g-url">GEMIS.CO.ZA</span>
+    <div class="g-stat"><b>50+</b><span>systems in production</span></div>
+  </div>
+</div>
+<script>ready(H=>{
+  const c='#d1202f';
+  H.circle('#a1',{color:c,padX:24,padY:16});
+  H.circle('#a2',{color:c,padX:24,padY:16});
+  H.circle('#a3',{color:c,padX:20,padY:14});
+  H.arrow([684,742],[630,772],{color:c,bend:10,width:3.5});
+  H.underline('#three',{color:'#ff5a63',width:5,dy:0,double:true});
+});</script>
+</body></html>

@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/gemis.css">
+<script src="../lib/rough.js"></script><script src="../lib/hand.js"></script><script src="iso.js"></script>
+<style>
+.head{position:absolute;left:60px;right:60px;top:150px}
+.head .g-h{font-size:70px;color:var(--deep);margin-top:26px}
+.win{position:absolute;left:60px;top:545px;width:760px;background:#fff;border:1px solid var(--rule);box-shadow:0 30px 60px -30px rgba(11,38,66,.45);transform:rotate(-1deg)}
+.win .tb{display:flex;align-items:center;gap:10px;padding:14px 18px;background:var(--paper);border-bottom:1px solid var(--rule);
+  font-family:'Montserrat';font-size:14px;letter-spacing:.16em;color:var(--ink2);text-transform:uppercase}
+.win .tb i{width:12px;height:12px;border-radius:50%;background:#d0d5dc;display:inline-block}
+.win .tb span{margin-left:12px}
+.f{display:grid;grid-template-columns:34px 1fr 120px;align-items:center;padding:13px 20px;border-bottom:1px solid #eef1f4;font-family:'IBM Plex Mono';font-size:19px;color:var(--ink)}
+.f:last-child{border-bottom:0}
+.f span{justify-self:start}
+.f em{font-style:normal;color:#9aa3ae;font-size:16px;text-align:right}
+.ic{width:20px;height:24px;background:#1d6f42;border-radius:2px;position:relative}
+.ic::after{content:"X";position:absolute;inset:0;color:#fff;font:700 12px/24px Inter;text-align:center}
+.q{position:absolute;left:845px;top:590px;width:220px;color:var(--pen);font-size:50px;transform:rotate(5deg)}
+.band{position:absolute;left:0;right:0;top:930px;height:270px;padding:40px 60px;color:#fff}
+.band .k{font-family:'Montserrat';font-weight:500;font-size:15px;letter-spacing:.24em;color:var(--steel);text-transform:uppercase}
+.band .t{font-family:'Montserrat';font-weight:300;font-size:44px;line-height:1.12;margin-top:16px;max-width:620px}
+.band .d{font-family:'Inter';font-size:21px;color:#b9cde0;margin-top:14px;max-width:600px;line-height:1.4}
+.cubes{position:absolute;right:20px;top:-60px;width:420px;height:340px}
+</style></head><body>
+<div class="poster grain">
+  <div class="g-bar"><div class="g-logo"><img src="../assets/gemis-diamond-white.svg">GEM INFORMATION SYSTEMS</div><div class="g-tag">FOR MANAGING DIRECTORS</div></div>
+  <div class="head">
+    <div class="g-eyebrow">Version control by filename</div>
+    <div class="g-h">Your business outgrew<br>the spreadsheet<br><b id="ya">years ago.</b></div>
+  </div>
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><span>Shared drive › Operations › Jobs</span></div>
+    <div class="f"><div class="ic"></div><span>JOBS_2024_FINAL.xlsx</span><em>14 MB</em></div>
+    <div class="f"><div class="ic"></div><span>JOBS_2024_FINAL_v2.xlsx</span><em>16 MB</em></div>
+    <div class="f"><div class="ic"></div><span id="f1">JOBS_FINAL_v7_USE THIS ONE.xlsx</span><em>23 MB</em></div>
+    <div class="f"><div class="ic"></div><span id="f2">JOBS_FINAL_v7_USE THIS ONE (Thandi).xlsx</span><em>23 MB</em></div>
+    <div class="f"><div class="ic"></div><span id="f3">Month-end — DO NOT SORT.xlsx</span><em>9 MB</em></div>
+  </div>
+  <div class="q hand">which one<br>is real?</div>
+  <div class="band blueprint">
+    <div class="cubes" id="cubes"></div>
+    <div class="k">Case study · Trans Hex Group</div>
+    <div class="t">From a weeks-long report to one click.</div>
+    <div class="d">Custom business software, built around how your business actually works.</div>
+  </div>
+  <div class="g-foot" style="background:#fff;color:var(--deep);border-top:1px solid var(--rule)">
+    <span class="g-btn dark">Book a discovery session</span>
+    <span class="g-url">GEMIS.CO.ZA</span>
+    <div class="g-stat" style="border-color:var(--rule)"><b style="color:var(--deep)">12+</b><span style="color:var(--blue)">years building systems</span></div>
+  </div>
+</div>
+<script>ready(H=>{
+  isoCubes(document.getElementById('cubes'),[[0,0,0,300,170],[1,0,0,300,170],[0,1,0,300,170],[0,0,1,300,170],[1,1,0,300,170],[1,0,1,300,170],[2,0,0,300,170,.6],[0,2,0,300,170,.6]],62,'rgba(220,232,242,.75)');
+  const c='#d1202f';
+  H.circle('#f1',{color:c,padX:24,padY:12});
+  H.circle('#f2',{color:c,padX:24,padY:12,seed:3});
+  H.arrow([880,712],[745,700],{color:c,bend:-30,width:3.5});
+  H.underline('#ya',{color:c,width:5,dy:-2});
+});</script>
+</body></html>
