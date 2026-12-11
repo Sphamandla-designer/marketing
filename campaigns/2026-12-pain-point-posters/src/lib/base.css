@@ -23,4 +23,4 @@ body{-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
 .sticky::before{content:"";position:absolute;left:50%;top:-14px;width:120px;height:30px;transform:translateX(-50%) rotate(-2deg);
   background:rgba(255,255,255,.55);box-shadow:0 1px 2px rgba(0,0,0,.08)}
 
-#ann{position:absolute;left:0;top:0;width:1080px;height:1350px;pointer-events:none;z-index:60;overflow:visible}
+#ann{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:60;overflow:visible}

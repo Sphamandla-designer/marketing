@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Facebook Page cover. Rendered at 2x = 1640x624 (Facebook's recommended upload size).
+     Desktop shows the full 820x312; mobile crops the sides to ~556px wide,
+     so every word sits inside the centre safe zone (x 150-670). Sides are decoration only. -->
+<meta name="size" content="820x312">
+<link rel="stylesheet" href="../lib/base.css"><link rel="stylesheet" href="../lib/gemis.css">
+<script src="../lib/rough.js"></script><script src="../lib/hand.js"></script><script src="../gemis/iso.js"></script>
+<style>
+html,body{width:820px;height:312px}
+.poster{width:820px;height:312px;color:#fff}
+.bg{position:absolute;inset:0}
+.cubesL{position:absolute;left:-150px;top:40px;width:340px;height:283px;opacity:.85}
+.cubesR{position:absolute;right:-120px;top:-70px;width:320px;height:267px;opacity:.6}
+.col{position:absolute;left:150px;width:520px;text-align:center}
+.brand{top:30px;display:flex;justify-content:center;align-items:center;gap:10px;font:500 11px Montserrat;letter-spacing:.26em}
+.brand img{width:22px}
+.pains{top:70px;white-space:nowrap;font:500 9.5px Montserrat;letter-spacing:.13em;color:#c3d6e8;text-transform:uppercase}
+.pains span{margin:0 5px}
+.pains i{font-style:normal;color:rgba(150,187,213,.5)}
+.h{top:112px;white-space:nowrap;font:300 24px/1.75 Montserrat;text-transform:uppercase;letter-spacing:.015em}
+.h b{font-weight:600}
+#caret{display:inline-block;width:16px;height:22px;vertical-align:-2px}
+.ins{position:absolute;font-family:Caveat;font-weight:700;font-size:25px;color:#ff5a63;transform:rotate(-5deg);white-space:nowrap}
+.cta{top:234px;display:flex;justify-content:center;align-items:center;gap:20px}
+.cta .g-btn{font-size:10.5px;padding:11px 16px;letter-spacing:.16em}
+.cta .g-url{font-size:11.5px}
+</style></head><body>
+<div class="poster grain dark">
+  <div class="bg blueprint"></div>
+  <div class="cubesL" id="cl"></div><div class="cubesR" id="cr"></div>
+  <div class="col brand"><img src="../assets/gemis-diamond-white.svg">GEM INFORMATION SYSTEMS</div>
+  <div class="col pains"><span id="p1">Double capture</span><i>·</i><span id="p2">Spreadsheet chaos</span><i>·</i><span id="p3">Systems nobody will touch</span></div>
+  <div class="col h">Business software built around<br>how your business<span id="caret"></span><b>works.</b></div>
+  <div class="ins" id="ins">actually</div>
+  <div class="col cta"><span class="g-btn">Book a discovery session</span><span class="g-url">GEMIS.CO.ZA</span></div>
+</div>
+<script>ready(H=>{
+  isoCubes(document.getElementById('cl'),[[0,0,0,300,200],[1,0,0,300,200],[0,1,0,300,200],[1,1,0,300,200],[0,0,1,300,200],[1,0,1,300,200],[2,1,0,300,200,.5]],62,'rgba(220,232,242,.5)');
+  isoCubes(document.getElementById('cr'),[[0,0,0,300,250],[1,0,0,300,250],[0,1,0,300,250],[0,0,1,300,250],[1,1,0,300,250,.6]],62,'rgba(220,232,242,.45)');
+  const red='#ff4d57';
+  ['#p1','#p2','#p3'].forEach((s,i)=>H.strike(s,{color:red,width:1.8,seed:40+i,roughness:1.2,opacity:.9}));
+  const c=H.box('#caret');
+  // proof-reader's insertion caret, with the missing word written in above
+  H.path([[c.x+2,c.y+c.h],[c.x+8,c.y+c.h-16],[c.x+14,c.y+c.h]],{color:red,width:2.6,roughness:.8});
+  const ins=document.getElementById('ins');
+  Object.assign(ins.style,{left:(c.x-30)+'px',top:(c.y-30)+'px'});
+});</script>
+</body></html>

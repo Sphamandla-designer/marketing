@@ -7,6 +7,7 @@ const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const ROOT = __dirname, SRC = path.join(ROOT, 'src'), OUT = path.join(ROOT, 'export');
 const BRANDS = ['gemis', 'managem', 'gemis-tech', 'studio'];
+const EXTRA = ['banners']; // non-4:5 formats; size from <meta name="size" content="WxH">
 const filter = process.argv[2] || '';
 
 (async () => {
@@ -15,18 +16,21 @@ const filter = process.argv[2] || '';
   page.on('console', m => m.type() === 'error' && console.log('  console:', m.text()));
   page.on('pageerror', e => console.log('  pageerror:', e.message));
   const done = [];
-  for (const b of BRANDS) {
+  for (const b of [...BRANDS, ...EXTRA]) {
     const dir = path.join(SRC, b);
     if (!fs.existsSync(dir)) continue;
     for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.html')).sort()) {
       const id = `${b}/${f.replace('.html', '')}`;
       if (filter && !id.includes(filter)) continue;
+      const m = fs.readFileSync(path.join(dir, f), 'utf8').match(/name="size" content="(\d+)x(\d+)"/);
+      const W = m ? +m[1] : 1080, Ht = m ? +m[2] : 1350;
+      await page.setViewportSize({ width: W, height: Ht });
       await page.goto('file://' + path.join(dir, f));
       await page.waitForFunction(() => window.__done === true, null, { timeout: 20000 });
       await page.waitForTimeout(150);
       fs.mkdirSync(path.join(OUT, b), { recursive: true });
       const out = path.join(OUT, b, f.replace('.html', '.png'));
-      await page.screenshot({ path: out, clip: { x: 0, y: 0, width: 1080, height: 1350 } });
+      await page.screenshot({ path: out, clip: { x: 0, y: 0, width: W, height: Ht } });
       const t = await page.title();
       console.log('ok', id, t.startsWith('ERR') ? t : '');
       done.push(path.relative(OUT, out));

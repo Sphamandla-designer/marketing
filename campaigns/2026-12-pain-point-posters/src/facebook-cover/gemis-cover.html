@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../lib/fonts.css">
+<script src="../lib/rough.js"></script><script src="../lib/hand.js"></script><script src="../gemis/iso.js"></script>
+<style>
+/* Facebook page cover: 820x312 CSS px, rendered at 2x = 1640x624 (Meta's recommended upload).
+   Mobile shows only the centre ~555px (x 132–687): everything that must read sits there.
+   Bottom-left stays quiet for the profile photo. */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:820px;height:312px;overflow:hidden}
+:root{--deep:#0b2642;--steel:#96bbd5;--pen:#e0313f}
+.poster{position:relative;width:820px;height:312px;overflow:hidden;color:#fff;font-family:Inter,sans-serif;
+  background-color:var(--deep);
+  background-image:repeating-linear-gradient(90deg,rgba(150,187,213,.07) 0 1px,transparent 1px 5px),
+  linear-gradient(160deg,#103152 0%,#0b2642 55%,#081d34 100%)}
+.poster::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+#ann{position:absolute;left:0;top:0;pointer-events:none;z-index:60;overflow:visible}
+.left{position:absolute;left:142px;top:52px;width:270px}
+.eb{display:flex;align-items:center;gap:8px;font:500 8.5px Montserrat;letter-spacing:.22em;color:var(--steel)}
+.eb img{width:20px}
+h1{font:300 31px/1.04 Montserrat;text-transform:uppercase;letter-spacing:.01em;margin-top:16px}
+h1 b{font-weight:600;display:block}
+.sub{font-size:11.5px;line-height:1.45;color:#b9cde0;margin-top:12px;width:250px}
+.card{position:absolute;left:430px;top:46px;width:250px;background:#fff;color:#121a26;padding:6px 0 4px;transform:rotate(-1.4deg);
+  box-shadow:0 18px 34px -16px rgba(0,0,0,.7)}
+.card .hd{font:500 7.5px Montserrat;letter-spacing:.22em;color:#4b5563;padding:6px 14px 8px;border-bottom:1px solid #e4e8ee}
+.row{display:flex;justify-content:space-between;align-items:baseline;padding:9px 14px;border-bottom:1px solid #eef1f4}
+.row:last-child{border:0}
+.row span{font:500 12.5px Inter}
+.row i{font:normal 500 7px Montserrat;letter-spacing:.16em;color:#2a5c8a;white-space:nowrap;margin-left:8px}
+.fixed{position:absolute;left:600px;top:236px;font:700 30px Caveat;color:#ff6b75;transform:rotate(-6deg)}
+.url{position:absolute;right:26px;bottom:18px;font:400 9px Montserrat;letter-spacing:.22em;color:var(--steel)}
+.cubes{position:absolute;right:-40px;top:70px;width:240px;height:200px;opacity:.55}
+</style></head><body>
+<div class="poster">
+  <div class="cubes" id="cubes"></div>
+  <div class="left">
+    <div class="eb"><img src="../assets/gemis-diamond-white.svg">GEM INFORMATION SYSTEMS</div>
+    <h1>We remove<b id="wa">the workarounds.</b></h1>
+    <div class="sub">Custom software, job management, product design and AI training — from one accountable team in Cape Town.</div>
+  </div>
+  <div class="card">
+    <div class="hd">THINGS YOUR BUSINESS SHOULDN'T DO</div>
+    <div class="row"><span id="r1">Capture every job three times</span><i>GEMIS</i></div>
+    <div class="row"><span id="r2">Run jobs from the group chat</span><i>MANAGEM</i></div>
+    <div class="row"><span id="r3">Avoid the system you paid for</span><i>STUDIO</i></div>
+    <div class="row"><span id="r4">Guess what AI can do</span><i>GEMIS TECH</i></div>
+  </div>
+  <div class="fixed">fixed.</div>
+  <div class="url">GEMIS.CO.ZA</div>
+</div>
+<script>ready(H=>{
+  isoCubes(document.getElementById('cubes'),[[0,0,0,300,200],[1,0,0,300,200],[0,1,0,300,200],[1,1,0,300,200],[0,0,1,300,200],[1,0,1,300,200],[2,0,0,300,200,.5],[0,2,0,300,200,.5]],62,'rgba(220,232,242,.5)');
+  const c='#e0313f';
+  ['#r1','#r2','#r3','#r4'].forEach((s,i)=>H.strike(s,{color:c,width:2.2,seed:40+i*7,roughness:1.2}));
+  H.underline('#wa',{color:'#ff6b75',width:3,dy:1});
+  H.tick(588,232,{color:'#ff6b75',width:2.6,size:20});
+});</script>
+</body></html>

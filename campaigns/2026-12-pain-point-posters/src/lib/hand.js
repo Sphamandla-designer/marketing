@@ -14,7 +14,8 @@
     const poster = document.querySelector('.poster');
     svg = document.createElementNS(NS, 'svg');
     svg.id = 'ann';
-    svg.setAttribute('viewBox', '0 0 1080 1350');
+    svg.setAttribute('viewBox', `0 0 ${poster.offsetWidth} ${poster.offsetHeight}`);
+    svg.style.width = poster.offsetWidth + 'px'; svg.style.height = poster.offsetHeight + 'px';
     poster.appendChild(svg);
     rc = rough.svg(svg);
     return svg;

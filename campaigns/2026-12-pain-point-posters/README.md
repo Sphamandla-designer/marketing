@@ -187,3 +187,14 @@ All three carry: **13–14 January 2027 · Jordan Wine Estate, Stellenbosch · R
 - **Testimonials.** The quotes and portraits come from the alumni videos on gemis.tech and are used word for word. Confirm the three alumni are happy to appear in paid ads, not just on the website.
 - **Illustrative content.** Chat messages, job amounts, file names, the "Johan" sticky note, the quote line items and the support tickets are invented to illustrate each pain. They are not client data. The ManaGEM screens are the product's own demo data.
 - **Studio prices** (R6,500 Teardown, 60-day credit) come from gemis.co.za/studio on 10 Dec 2026.
+
+---
+
+## 5. GEMIS Facebook cover (banner)
+
+![GEMIS Facebook cover](export/banners/gemis-facebook-cover.png)
+
+- **File:** `export/banners/gemis-facebook-cover.png`, 1640 × 624 px. This is Facebook's recommended cover size. It is kept as PNG because Facebook compresses text-heavy covers less when they are PNG.
+- **Safe zone:** desktop shows the whole cover, but mobile crops the sides to roughly the centre 1110 px. All text sits inside that centre area. The wireframe cubes on the sides are decoration only.
+- **Idea:** the three GEMIS pains are crossed out in red pen: double capture, spreadsheet chaos, systems nobody will touch. The site's own line then gets a proof-reader's caret that inserts the handwritten word "actually": *"Business software built around how your business ^actually works."*
+- **Source:** `src/banners/gemis-facebook-cover.html`. Rebuild with `node render.js banners`.
